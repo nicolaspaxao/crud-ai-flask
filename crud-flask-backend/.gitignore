@@ -1,0 +1,4 @@
+.env
+
+# Do not ignore the template file
+!.env.template
